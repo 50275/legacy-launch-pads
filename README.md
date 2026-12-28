@@ -1,6 +1,6 @@
 # [legacy-launch-pads](<https://github.com/50275/legacy-launch-pads/tree/main>)
 
-A mod for Mindustry versions newer than v146/v7. Not available on iOS. It restores the older v146/v7 launch pad behavior. 
+This mod is mostly obsolete; upon starting your game you can enter `Planets.serpulo.campaignRules.legacyLaunchPads = true`. A mod for Mindustry versions newer than v146/v7. Not available on iOS. It restores the older v146/v7 launch pad behavior. 
 
 # Installation
 
@@ -12,7 +12,7 @@ If this mod isn't in the mod browser, Code -> Download ZIP.
 No, you can remove this mod from your game at any time. You will then need to run the following console command: `Planets.serpulo.campaignRules.legacyLaunchPads = false;`. Your legacy launch pads will then work just like advanced launch pads. *However*, you should still make a backup of your game data (Mindustry -> Settings -> Game Data -> Export Data) before using any mod, including this one. I am not responsible for lost game data. 
 
 **Why isn’t/won’t this be on iOS?**
-This mod uses features unable to HJSON. There are no workarounds. 
+iOS rejects mods containing code, such as this one.  
 
 **How do I unlock the launch pad?**
 It's unlocked with the advanced launch pad. 
